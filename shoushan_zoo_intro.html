@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>壽山動物園知名動物導覽</title>
+    <style>
+        :root {
+            --primary-color: #2e7d32;
+            --secondary-color: #558b2f;
+            --accent-color: #fdd835;
+            --text-color: #333;
+            --bg-color: #f9fdf9;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: var(--card-bg);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: var(--primary-color);
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            border-bottom: 3px solid var(--accent-color);
+            padding-bottom: 15px;
+        }
+
+        h2 {
+            text-align: center;
+            color: var(--secondary-color);
+            font-size: 1.5em;
+            margin-top: 0;
+        }
+
+        h3 {
+            color: var(--primary-color);
+            border-left: 5px solid var(--accent-color);
+            padding-left: 10px;
+            margin-top: 30px;
+            font-size: 1.3em;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        ul,
+        ol {
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .highlight-text {
+            color: #c62828;
+            font-weight: bold;
+        }
+
+        .info-box {
+            background-color: #f1f8e9;
+            padding: 15px;
+            border-radius: 5px;
+            border: 1px solid #c5e1a5;
+            margin-bottom: 20px;
+        }
+
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        a:hover {
+            color: var(--secondary-color);
+            text-decoration: underline;
+        }
+
+        .animal-section {
+            display: grid;
+            gap: 15px;
+        }
+
+        @media (min-width: 600px) {
+            .animal-item {
+                display: flex;
+                align-items: baseline;
+            }
+
+            .animal-item strong {
+                min-width: 120px;
+                flex-shrink: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1><strong>壽山動物園 知名動物導覽</strong></h1>
+            <h2><strong>Shoushan Zoo Popular Animals Guide</strong></h2>
+        </header>
+
+        <section>
+            <p>
+                壽山動物園座落於高雄市壽山東南端，不僅是南部最大的公立動物園，更是親子休閒與生態教育的重要場域。
+                園區近年來致力於「新動物園運動」，透過立體空橋參觀動線與友善動物的棲地設計，拉近了人與動物的距離。<br />
+                本網頁旨在介紹園區內的超人氣動物明星，從威風凜凜的猛獸到療癒可愛的草食動物，帶領民眾認識這些動物大使們的生活與特色。
+            </p>
+        </section>
+
+        <section class="info-box">
+            <h3><strong>園區資訊</strong></h3>
+            <ul>
+                <li><strong>開放時間：</strong>週二至週日 09:00 ~ 17:00 (週一休園)</li>
+                <li>
+                    <strong>園區地點：</strong>高雄市壽山動物園<br />
+                    804 高雄市鼓山區萬壽路350號
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h3><strong>明星動物介紹 Featured Animals</strong></h3>
+            <p style="margin-left: 20px; color: #c62828;">
+                <strong>本園區擁有眾多深受遊客喜愛的動物明星，以下為四大熱門觀賞主題：</strong>
+            </p>
+
+            <ul class="animal-section" style="margin-left: 20px;">
+                <li class="animal-item">
+                    <strong>主題Ａ：深受喜愛的在地明星</strong><br />
+                    <span style="display:block">
+                        包含最具代表性的<strong>台灣黑熊「波比」</strong>，因站立姿勢神似人類而爆紅；以及調皮活潑的<strong>非洲象「阿里」</strong>，都是園區內元老級的人氣王。
+                    </span>
+                </li>
+                <li class="animal-item">
+                    <strong>主題Ｂ：備受矚目的新萌寵</strong><br />
+                    <span style="display:block">
+                        近期引進的<strong>水豚</strong>家族，以呆萌的模樣療癒了無數遊客；還有站哨時模樣可愛的<strong>狐獴</strong>，皆是小朋友的最愛。
+                    </span>
+                </li>
+                <li class="animal-item">
+                    <strong>主題Ｃ：智慧與力量的展現</strong><br />
+                    <span style="display:block">
+                        包含聰明的<strong>紅毛猩猩「咪咪」</strong>，常展現擬人化的趣味行為；以及帥氣的<strong>孟加拉虎</strong>與<strong>白老虎「昭海」</strong>，展現王者風範。
+                    </span>
+                </li>
+                <li class="animal-item">
+                    <strong>主題Ｄ：溫馴療癒的草食動物</strong><br />
+                    <span style="display:block">
+                        被稱為「療癒教主」的<strong>羊駝</strong>，以及珍稀的<strong>侏儒河馬</strong>，漫步在園區內展現悠閒的生活步調。
+                    </span>
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h3><strong>活動與餵食時刻 (Event Schedule)</strong></h3>
+            <ul style="margin-left: 20px;">
+                <li><strong>每日開園：</strong><span style="color: grey; text-decoration: line-through;">08:00</span> 09:00
+                    (上午)<br />Open Daily: 09:00 AM</li>
+                <li><strong>最後入園：</strong>16:30 (下午)<br />Last Admission: 16:30 PM</li>
+                <li><strong>動物餵食秀：</strong>不定期舉辦，請留意廣播公告<br />Feeding Show: Please pay attention to broadcasts</li>
+                <li><strong>暑期夜間開放：</strong><span style="color: #2e7d32;"><strong>每週六、日延長開放至 20:00</strong></span>
+                    (僅限7-8月)<br />Summer Night Opening: Extended to 20:00 on weekends (July-Aug only)</li>
+            </ul>
+        </section>
+
+        <section>
+            <h3><strong>參觀須知 & 購票資訊</strong></h3>
+
+            <p><span style="color: #c0392b;"><strong>■ 購票方式</strong></span></p>
+
+            <ol style="margin-left: 20px;">
+                <li>
+                    <strong>本園區提供多元購票管道：</strong>
+                    <ul style="margin-left: 20px; list-style-type: circle;">
+                        <li><span style="color: var(--primary-color);"><strong>現場購票</strong></span>：可使用現金、一卡通、悠遊卡。</li>
+                        <li><span style="color: var(--primary-color);"><strong>線上預約</strong></span>：建議假日人潮眾多時提前預約。<br />
+                            線上購票系統: <a href="https://zoo.kcg.gov.tw/">https://zoo.kcg.gov.tw/</a></li>
+                    </ul>
+                </li>
+
+                <li><span style="color: #c0392b;"><strong>全票價格：</strong>新台幣 40 元。</span></li>
+                <li><strong>半票價格：</strong>新台幣 20 元 (6歲以上兒童、學生)。</li>
+                <li><strong>免票對象：</strong>6歲以下兒童、65歲以上長者（需出示證件）。</li>
+                <li><strong>請勿餵食動物，並保持園區整潔。</strong></li>
+            </ol>
+        </section>
+
+        <footer style="margin-top: 40px; border-top: 1px solid #ddd; padding-top: 20px;">
+            <h3 style="border: none; padding: 0;"><strong>聯絡資訊</strong></h3>
+            <p>
+                <strong>
+                    高雄市壽山動物園管理中心<br />
+                    電話：07-5215187<br />
+                    Email：<a href="mailto:shoushanzoo@kcg.gov.tw">shoushanzoo@kcg.gov.tw</a><br />
+                    Shoushan Zoo Management Center
+                </strong>
+            </p>
+
+            <ul>
+                <li><span style="color: var(--primary-color);"><strong>官方網站：</strong></span> <a
+                        href="https://zoo.kcg.gov.tw/">https://zoo.kcg.gov.tw/</a></li>
+                <li><span style="color: var(--primary-color);"><strong>Facebook 粉絲專頁：</strong> </span><a
+                        href="https://www.facebook.com/ShouShanZoo">Shou Shan Zoo</a></li>
+            </ul>
+        </footer>
+    </div>
+</body>
+
+</html>
